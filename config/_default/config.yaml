@@ -25,9 +25,13 @@ module:
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-reveal
   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5
+  mounts:
+  - source: static
+    target: static
+    files: ['! **.DS_Store']
   hugoVersion:
     extended: true
-    min: "0.156.0"
+    min: "0.158.0"
 
 ############################
 ## ADVANCED
