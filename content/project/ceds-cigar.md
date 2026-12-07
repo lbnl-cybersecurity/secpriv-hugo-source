@@ -58,7 +58,7 @@ DOE/LBNL Press Release: "[Berkeley Lab Aims to Strengthen the Cybersecurity of t
 [Daniel Arnold](https://eta.lbl.gov/people/daniel-arnold) (Co-PI; LBNL)
 
 #### Senior Personnel:
-[Reinhard Gentz](https://crd.lbl.gov/divisions/scidata/idf/staff/reinhard-gentz/) (LBNL)  \
+[Reinhard Gentz](https://crd.lbl.gov/reinhard-gentz/) (LBNL)  \
 [Ciaran Roberts](http://eetd.lbl.gov/people/ciaran-roberts) (LBNL) \
 [Sy-Toan Ngo](https://eta.lbl.gov/people/sy-toan-ngo) (LBNL)\
 [David Pinney](https://www.linkedin.com/in/davidwpinney/) (Lead at NRECA) \
@@ -111,4 +111,4 @@ Ignacio Losada Carreño, Raksha Ramakrishna, Anna Scaglione, Daniel Arnold, Ciar
 
 Ciaran Roberts Sy-Toan Ngo, Alexandre Milesi, Sean Peisert, Daniel Arnold, Shammya Saha, Anna Scaglione, Nathan Johnson, Anton Kocheturov, Dmitriy Fradkin, "[Deep Reinforcement Learning for DER Cyber-Attack Mitigation](https://escholarship.org/uc/item/5069z5wn)," _Proceedings of the [IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)](https://sgc2020.ieee-smartgridcomm.org)_, November 11–13, 2020.
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

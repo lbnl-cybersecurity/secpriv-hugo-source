@@ -160,14 +160,14 @@ map:
   provider: ''
   api_key: ''
   zoom: 15
-marketing:
-  seo:
-    google_tag_manager: ''
-    google_site_verification: ''
-    baidu_site_verification: ''
-  analytics:
-    google_analytics: ''
-    baidu_tongji: ''
+#marketing:
+#  seo:
+#    google_tag_manager: ''
+#    google_site_verification: ''
+#    baidu_site_verification: ''
+#  analytics:
+#    google_analytics: ''
+#    baidu_tongji: ''
 cms:
   branch: master
   local_backend: false

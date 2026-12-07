@@ -40,7 +40,8 @@ caption = ""
 
 #### Principal Investigators and Site Leads (October 2024 Onwards)
 
-[Jim Basney](https://jbasney.net) (Co-PI, Senior Advisor, and Site Lead at UIUC/NCSA [PI and Director, 2022-Sept. 2024]) \
+
+[Josh Drake](https://www.linkedin.com/in/josh-drake-28a7857/) (Site Lead at UIUC/NCSA) \
 [Carolyn Ellis](https://search.asu.edu/profile/5012856) (Co-PI and Site Lead at ASU) \
 [Mary Ann Leung](https://shinstitute.org/mary-ann-leung-founder-and-president-2/) (Site Lead at SHI) \
 [James A. Marsteller](https://www.psc.edu/james-marsteller/) (Co-PI and Site Lead at PSC) \
@@ -52,38 +53,60 @@ caption = ""
 
 #### Additional LBNL Staff
 
-[Daniel Arnold](https://eta.lbl.gov/people/daniel-arnold) \
-[Daniel Gunter](https://crd.lbl.gov/daniel-gunter/) \
-[Drew Paine](https://crd.lbl.gov/pained/) \
-[Damian Rouson](https://crd.lbl.gov/damian-rouson/)
-
+[Alberto Díaz-González](https://eta.lbl.gov/people/alberto-diaz-gonzalez) \
+[Ingrid Ockert](https://cs.lbl.gov/profile/iockert/) \
+[Drew Paine](https://profiles.lbl.gov/33987-drew-paine) \
+[Katherine Rasmussen](https://profiles.lbl.gov/279731-katherine-rasmussen) \
+[Damian Rouson](https://profiles.lbl.gov/148652-damian-rouson) \
+[Jason Salinas](https://cs.lbl.gov/profile/jsalinas/) \
+[Karen Whitenack](https://scidata.lbl.gov/people/) (Project Manager, CS) 
 
 #### LBNL Project Alumni
 
-[Reinhard Gentz](https://crd.lbl.gov/divisions/scidata/idf/staff/reinhard-gentz/) \
-[Jason R. Lee](https://www.nersc.gov/about/nersc-staff/networking-security/jason-lee/) 
+[Daniel Arnold](https://eta.lbl.gov/people/daniel-arnold) \
+[Reinhard Gentz](https://www.linkedin.com/in/reinhard-gentz-1a36551a3/) \
+[Daniel Gunter](https://crd.lbl.gov/daniel-gunter/) \
+[Jason R. Lee](https://www.linkedin.com/in/jrlee/) 
 
 
 #### Former PIs and Site Leads:
 
+[Jim Basney](https://jbasney.net) (Former PI and Director, 2022-Sept. 2024, Former Co-PI and Site Lead at UIUC/NCSA (2012-2022 and Oct. 2024-Aug. 2026)) \
 [Kathy Benninger](https://psc.edu/staff/benninger) (Former Site Lead at PSC) \
 [Dana Brunson](https://www.linkedin.com/in/dana-brunson-3955ab11/) (Former Co-PI / Site Lead at Internet2) \
 [Randal Butler](https://www.linkedin.com/in/randy-butler-59821911/) (Former Co-PI at UIUC) \
-[Von Welch](http://www.vonwelch.com/about/) (Former PI and Founding Director, IU)
+[Von Welch](http://www.vonwelch.com/about/) (Founding Director and PI until 2022, IU)
 
 
-The mission of Trusted CI, the National Science Foundation Cybersecurity of Excellence, is to improve the cybersecurity of NSF computational science and engineering projects, while allowing those projects to focus on their science endeavors.
+The mission of Trusted CI is to enable trustworthy NSF science by partnering with cyberinfrastructure (CI) operators to build and maintain effective cybersecurity programs, publishing resources that are valuable to the broader NSF community, and supporting the processes, tools, and knowledge to secure NSF research progress.
 
-As the National Science Foundation Cybersecurity Center of Excellence, Trusted CI draws on expertise from multiple internationally recognized institutions, including [Indiana University](https://cacr.iu.edu/), the [University of Illinois](https://www.ncsa.illinois.edu/), the [University of Wisconsin-Madison](https://www.wisc.edu/), the [Pittsburgh Supercomputing Center](https://www.psc.edu/), and [Berkeley Lab](https://www.lbl.gov/). Drawing on this expertise, Trusted CI collaborates with NSF-funded research organizations to focus on addressing the unique cybersecurity challenges faced by such entities. In addition to our leadership team, a world-class [Trusted CI Advisory Committee](https://www.trustedci.org/advisory-committee) adds its experience and a critical eye to the center's strategic decision-making.
+As the National Science Foundation Cybersecurity Center of Excellence, Trusted CI draws on expertise from multiple internationally recognized institutions, including [Indiana University](https://cacr.iu.edu/), the [University of Illinois](https://www.ncsa.illinois.edu/), the [University of Wisconsin-Madison](https://www.wisc.edu/), the [Pittsburgh Supercomputing Center](https://www.psc.edu/), [Arizona State University](https://www.asu.edu), [Sustainable Horizons Institute](https://shinstitute.org), and [Berkeley Lab](https://www.lbl.gov/). Drawing on this expertise, Trusted CI collaborates with NSF-funded research organizations to focus on addressing the unique cybersecurity challenges faced by such entities. In addition to our leadership team, a world-class [Trusted CI Advisory Committee](https://www.trustedci.org/advisory-committee) adds its experience and a critical eye to the center's strategic decision-making.
 
 Berkeley Lab is the lead institution for Trusted CI.  Berkeley Lab's additional roles in Trusted CI have included co-leading the [Open Science Cyber Risk Profile (OSCRP)](http://trustedci.github.io/OSCRP/) working group -- a cross-disciplinary group of computer security professionals and scientific researchers that worked to develop a document designed to help researchers understand the cyber risks to their work.  It has also led studies into [scientific data integrity](http://hdl.handle.net/2022/24910), [scientific data confidentiality](https://escholarship.org/uc/item/7cz7m1ws), [software assurance in science](https://blog.trustedci.org/2021/12/publication-of-trusted-ci-guide-to.html), the [security of operational technology in science](https://blog.trustedci.org/2022/01/announcing-2022-trusted-ci-annual.html), and [building security into NSF Major Facilities by design](https://blog.trustedci.org/2023/01/announcing-2023-trusted-ci-annual.htm).
 
 
-This project is supported by award # [ACI-1547272](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1547272), [OAC-1920430](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1920430), and [OAC-2241313](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2241313) from the National Science Foundation's Office of Advanced Cyberinfrastructure.
+This project is supported by the National Science Foundation under Interagency Agreement #A2407-049-089-064206.0.  In the past, Trusted CI was also supported by National Science Foundation awards 
+[ACI-1547272](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1547272), [OAC-1920430](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1920430), and [OAC-2241313](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2241313).
 
 Read more at the [Trusted CI web site](https://trustedci.org).
 
 ### News about from LBNL's involvement with this center:
+
+[2025 Trusted CI Student Program Cohort Announced](https://blog.trustedci.org/2025/05/StudentCohort.html) – May 9, 2025
+
+[Trusted CI Webinar: The Operational Technology Procurement Vendor Matrix](https://blog.trustedci.org/2025/03/ot-matrix.html) – Mar. 14, 2025
+
+[Trusted CI 2024 Summit Report Now Available](https://blog.trustedci.org/2025/03/trusted-ci-2024-summit-report-now.html) – Mar. 12, 2025
+
+[Trusted CI and the Research Infrastructure Security Community Respond to NSF’s Draft Research Infrastructure Guide](https://blog.trustedci.org/2025/03/trusted-ci-and-research-infrastructure.html) – Mar. 10, 2025
+
+[Trusted CI: Relaunching and Expanding the Student Program](https://blog.trustedci.org/2025/01/trusted-ci-relaunching-and-expanding.html) – Jan. 30, 2025
+
+[From Silos to Community: The Rapid Rise of RRCoP to Support Regulated Research](https://blog.trustedci.org/2025/01/RiseofRRCoP.html) – Jan. 6, 2025
+
+[Students Praise the Summit for Networking, Collaboration, and Professional Development](https://blog.trustedci.org/2024/11/2024-Student-Progra.html) — Nov. 19, 2024
+
+[Announcing the Publication of v2 of the Trusted CI OT Procurement Matrix & Companion Guide](https://blog.trustedci.org/2024/10/v2-OT-Matrix-and-Guide.html) – Oct. 7, 2024
 
 [Cybersecurity Center of Excellence Receives Five-Year, $6M/Year Award From NSF](https://cs.lbl.gov/news-media/news/2024/trusted-ci-nsf-release) [[expanded announcement](https://crd.lbl.gov/news-and-publications/news/2024/trusted-ci-nsf-award)] — Oct. 3, 2024
 
@@ -175,6 +198,12 @@ Sean Peisert, Von Welch, Andrew Adams, Michael Dopheide, Susan Sons, RuthAnne Be
 
 ### Trusted CI Webinars and Talks involving personnel from LBNL:
 
+Sean Peisert, “[Trusted CI’s Operational Technology Procurement Matrix](https://www.unols.org/sites/default/files/2025-12/202511rvtec_peisert_sean_ot_procurement_matrix.pdf),”  [Research Vessel Technical Enhancement Committee (RVTEC) Meeting](https://www.unols.org/event/meeting/unols-2025-rvtec-meeting), Scripps Institution of Oceanography, La Jolla, CA, November 3, 2025.
+
+Sean Peisert, “Trusted CI Updates,” [NSF Cybersecurity Summit](https://www.trustedci.org/2025-nsf-cybersecurity-summit), National Center for Atmospheric Research, Boulder, CO, October 21, 2025.
+
+Sean Peisert, “Securing NSF Research Cyberinfrastructure,” National Academies of Sciences, Engineering, and Medicine (NASEM), [Future Directions for NSF’s Advanced Cyberinfrastructure (Meeting # 7 - Virtual)](https://www.nationalacademies.org/event/45012_07-2025_future-directions-for-nsf-s-advanced-cyberinfrastructure-meeting-7-virtual), July 7, 2025.
+
 Sean Peisert, “LBNL Electric Grid Cybersecurity research and Trustworthy Scientific Cyberinfrastructure,” [Networking and Information Technology Research and Development (NITRD) Cyber Security and Information Assurance (CSIA) Interagency Working Group (IWG)](https://www.nitrd.gov/coordination-areas/csia/) Meeting, May 23, 2024.
 
 <A HREF="https://www.nsf.gov/staff/staff_bio.jsp?lan=tghoward&org=NSF&from_org=NSF">Tim Howard</A> (NSF/USAP),
@@ -200,4 +229,4 @@ Von Welch & Sean Peisert, "[Open Science Cyber Risk Profile (OSCRP)](https://www
 [OSCRP]: http://trustedci.github.io/OSCRP/OSCRP.html
 [OSCRP-Mag]: https://escholarship.org/uc/item/5677f8fh
   
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

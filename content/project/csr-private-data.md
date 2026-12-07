@@ -60,7 +60,7 @@ This project is supported by Berkeley Lab Contractor Supported Research funding.
 #### Past Researchers
 
 [Hamdy Elgammal][Elgammal] \
-[Reinhard Gentz](https://crd.lbl.gov/divisions/scidata/idf/staff/reinhard-gentz/)  
+[Reinhard Gentz](https://crd.lbl.gov/reinhard-gentz/)  
 
 #### Past Students:
 
@@ -76,8 +76,8 @@ This project is supported by Berkeley Lab Contractor Supported Research funding.
 [Song]: https://www.linkedin.com/in/jinyue-song-17021668/
 
 [Ammar]: https://www.linkedin.com/in/ammarhydr/
-[Chuah]: https://crd.lbl.gov/divisions/scidata/idf/affiliates/chen-nee-chuah/
-[Elgammal]: https://crd.lbl.gov/divisions/scidata/idf/staff/hamdy-hosny-elgammal/
+[Chuah]: https://crd.lbl.gov/chen-nee-chuah/
+[Elgammal]: https://crd.lbl.gov/hamdy-hosny-elgammal/
 [Macfarlane]: https://eta.lbl.gov/people/jane-macfarlane
 [Zhang]: https://faculty.engineering.ucdavis.edu/zhang/
 
@@ -87,15 +87,26 @@ This project is supported by Berkeley Lab Contractor Supported Research funding.
 
 [Summer Students Tackle COVID-19](https://cs.lbl.gov/news-media/news/2020/summer-students-support-covid-19-response) - Oct. 21, 2020
 
+
+### Software resulting from this project:
+
+[Differentially Private Adaptive Noise Injection DP-ANI](https://github.com/lbnl-cybersecurity/DPANI)
+
+[Differentially Private Map Matching (DPMM)](https://github.com/lbnl-cybersecurity/DPMM)
+
 ### Publications resulting from this project:
 
-Ammar Haydari, Chen-Nee Chuah, Michael Zhang, Jane Macfarlane, and Sean Peisert, "Differentially Private Map Matching for Mobility Trajectories," _Proceedings of the [2022 Annual Computer Security Applications Conference (ACSAC)](https://www.acsac.org/2022/)_, Austin, TX, December 5-9, 2022.
+Ammar Haydari, Chen-Nee Chuah, Michael Zhang, Jane Macfarlane, and Sean Peisert, "[Differentially Private Map Matching for Mobility Trajectories](https://dl.acm.org/doi/10.1145/3564625.3567974)," _Proceedings of the [2022 Annual Computer Security Applications Conference (ACSAC)](https://www.acsac.org/2022/)_, Austin, TX, December 5-9, 2022.
 
 Hector Garcia Martin, Tijana Radivojevic, Jeremy Zucker, Kristofer Bouchard, Jess Sustarich, Sean Peisert, Dan Arnold, Nathan Hillson, Gyorgy Babnigg, Jose Manuel Marti, Christopher J. Mungall, Gregg T. Beckham, Lucas Waldburger, James Carothers, ShivShankar Sundaram, Deb Agarwal, Blake A. Simmons, Tyler Backman, Deepanwita Banerjee, Deepti Tanjore, Lavanya Ramakrishnan, and Anup Singh, "[Perspectives for Self-Driving Labs in Synthetic Biology](https://arxiv.org/abs/2210.09085)," arXiv preprint [arXiv:2210.09085](https://arxiv.org/abs/2210.09085), 14 Oct 2022.
 
 Ammar Haydari, Michael Zhang, Chen-Nee Chuah, Jane Macfarlane, and Sean Peisert, "[Adaptive Differential Privacy Mechanism for Aggregated Mobility Dataset](https://arxiv.org/abs/2112.08487)," arXiv preprint arXiv:2112.08487, 10 Dec 2021.
 
 Luca Pion-Tonachini, Kristofer Bouchard, Hector Garcia Martin, Sean Peisert, W. Bradley Holtz, Anil Aswani, Dipankar Dwivedi, Haruko Wainwright, Ghanshyam Pilania, Benjamin Nachman, Babetta L. Marrone, Nicola Falco, Prabhat, Daniel Arnold, Alejandro Wolf-Yadlin, Sarah Powers, Sharlee Climer, Quinn Jackson, Ty Carlson, Michael Sohn, Petrus Zwart, Neeraj Kumar, Amy Justice, Claire Tomlin, Daniel Jacobson, Gos Micklem, Georgios V. Gkoutos, Peter J. Bickel, Jean-Baptiste Cazier, Juliane Müller, Bobbie-Jo Webb-Robertson, Rick Stevens, Mark Anderson, Ken Kreutz-Delgado, Michael W. Mahoney, James B. Brown, "[Learning from Learning Machines: a New Generation of AI Technology to Meet the Needs of Science](https://arxiv.org/abs/2111.13786)," arXiv preprint [arXiv:2111.13786](https://arxiv.org/abs/2111.13786), 27 Nov 2021.
+
+### Patents Resulting Partially from this Project
+
+Sean Peisert,  “[Methods, Systems, and Devices for Trusted Execution Environments and Secure Data Processing and Storage Environments](https://patents.google.com/patent/US12596806/en),” Granted U.S. Patent No. US 12,596,806 B2, Apr. 7, 2026.
 
 
 ### Presentations:
@@ -141,4 +152,4 @@ Sean Peisert, "[Usable Computer Security and Privacy to Enable and Encourage Dat
 
 Sean Peisert, "[Cybersecurity Challenges and Opportunities in High-Performance Computing Environments](https://2018.isc-program.com/?page_id=10&id=inv_sp155&sess=sess126)," [International Supercomputing Conference (ISC)](https://2018.isc-program.com/), Frankfurt, Germany,  June 26, 2018.
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

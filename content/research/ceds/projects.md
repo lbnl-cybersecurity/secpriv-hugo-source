@@ -58,13 +58,13 @@ subtitle = ""
  css_class = ""
 +++
 
-Berkeley Lab [Computing Sciences Research][CRD] is an active participant in a number of projects in the arena of cybersecurity for energy delivery systems.  Recently, this work has been funded largely via DOE's [Cybersecurity for Energy Delivery Systems (CEDS) research program](https://www.energy.gov/ceser/activities/cybersecurity-critical-energy-infrastructure/cybersecurity-research-development-and). These projects include collaborations with academic, vendor, and utility partners. 
+Lawrence Berkeley National Laboratory (Berkeley Lab) [Computing Sciences Research][CRD] performs extensive research and development in cybersecurity for energy delivery systems.  In recent years, this work has been funded largely via DOE's [Risk Management Tools and Technologies (RMT)](https://www.energy.gov/ceser/activities/cybersecurity-critical-energy-infrastructure/cybersecurity-research-development-and) within the [Office of Cybersecurity, Energy Security, and Emergency Response (CESER)](https://www.energy.gov/ceser/office-cybersecurity-energy-security-and-emergency-response). These projects include collaborations with academic, vendor, and utility partners. In recent years, LBNL's work in this domain have emphasized novel ideas that leverage and integrate AI and [electrical grid physics]({{< ref "/project/ceds-cps-security.md" >}}). 
+
 
 [CRD]: https://crd.lbl.gov
 
-Berkeley Lab's work in security for power grid control systems emphasizes both its historical role in developing, deploying and testing the [Zeek (Bro) Network Security Monitor](https://www.zeek.org), as well as novel ideas that [leverage and integrate physics]({{< ref "/project/ceds-cps-security.md" >}}) — physical limitations, physical sensor output, and insight into commands sent to control systems — to help monitor and protect networked energy system devices under control.
 
-Recent highlights of Berkeley Lab Computing Sciences' cybersecurity research activities in cybersecurity for energy delivery systems include:
+Recent highlights of Berkeley Lab Computing Sciences' cybersecurity R&D activities in cybersecurity for energy delivery systems include:
 
 * Development and application of differential privacy to [power grid](https://secpriv.lbl.gov/project/ceds-privacy/) and [vehicle mobility](https://secpriv.lbl.gov/project/csr-private-data/) data and applications &rArr; The DOE Office of [Cybersecurity, Energy Security, and Emergency Response (CESER)](https://www.energy.gov/ceser/office-cybersecurity-energy-security-and-emergency-response) is seeking to deploy the former operationally and the latter has already enabled mobility research otherwise not possible due to data sharing restrictions.
 
@@ -82,6 +82,8 @@ Recent highlights of Berkeley Lab Computing Sciences' cybersecurity research act
 
 
 ### Key Representative Publications:
+
+Tong Wu, Anna Scaglione, Nikhil Ravi, Sean Peisert, and Daniel Arnold, "Optimal Control of Differentially Private EV Charging: A Scalable Learning Approach under Uncertainty," _[IEEE Internet of Things Journal](https://ieee-iotj.org)_, accepted 12 Oct 2025.
 
 Robert Currie, Sean Peisert, Anna Scaglione, Aram Shumavon, and Nikhil Ravi, "Data Privacy for the Grid: Toward a Data Privacy Standard for Inverter-Based and Distributed Energy Resources," _[IEEE Power & Energy Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8014)_, 21(5), pp. 58-57, Sept.-Oct 2023.
 

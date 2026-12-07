@@ -38,4 +38,4 @@ This project was led at LBNL by [Sean Peisert](https://www.cs.ucdavis.edu/~peise
  
 More information is available at the [UC Davis resilience project web site](http://www.cs.ucdavis.edu/~peisert/projects/resilience.html).
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

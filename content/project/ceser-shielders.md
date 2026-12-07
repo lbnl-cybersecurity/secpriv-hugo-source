@@ -46,29 +46,49 @@ DOE Press Release: "[DOE Announces $39 Million in Research Funding to Enhance Cy
 #### Principal Investigator:
 [Sean Peisert](https://www.cs.ucdavis.edu/~peisert/) (PI; LBNL)  
 
-#### Co-Leads:
-[Daniel Arnold](https://eta.lbl.gov/people/daniel-arnold) (Co-PI; LBNL) \
+#### Site Leads:
+[Daniel Arnold](https://www.linkedin.com/in/daniel-arnold-78b59269/) (Co-PI; LBNL → LLNL) \
 [Anna Scaglione](https://sinelab.tech.cornell.edu/anna-scaglione/) (Co-PI; Cornell Tech)  \
-[Aram Shumavon](https://www.linkedin.com/in/aram-shumavon-3a8472/) (Co-PI; Kevala) \
-[Parth Pradhan](https://www.linkedin.com/in/parth-pradhan-abb9966/) (Kevala) \
-[Ryan Cryar](https://www.nrel.gov/research/staff/ryan-cryar.html) (NREL)
+[Aram Shumavon](https://www.linkedin.com/in/aram-shumavon-3a8472/) (Kevala) 
+
+#### Senior Personnel:
+[Merilyn Chesler](https://www.linkedin.com/in/merilyn-chesler/) (Kevala) \
+[Ryan Hildebrant](https://www.linkedin.com/in/ryanhilde28/) (LLNL) \
+[Jason MacDonald](https://eta.lbl.gov/people/jason-macdonald) (LBNL) \
+[Chuck Moran](https://www.linkedin.com/in/chuck-moran/) (Kevala)
 
 #### Postdocs:
-[Dr. Hang Liu](https://scholar.google.com/citations?user=n1tKLQcAAAAJ&hl=en) ([Cornell Tech](https://www.tech.cornell.edu))
+[Chenyue Zhang](https://chenyuezhang-evelyn.github.io) ([Cornell Tech](https://www.tech.cornell.edu))
 
 #### Graduate Students:
-[Andrew Campbell](https://sinelab.tech.cornell.edu/research/people/andrew_campbell/) ([Cornell Tech](https://www.tech.cornell.edu))
+[Andrew Campbell](https://sinelab.tech.cornell.edu/research/people/andrew_campbell/) ([Cornell Tech](https://www.tech.cornell.edu)) \
+[Yue Huang](https://etherial-h.github.io) ([Cornell Tech](https://www.tech.cornell.edu)) 
 
+<!--
 #### Additional Researchers
 
 [Dr. Tong Wu](https://tong-andrew-wu.github.io) (University of Central Florida)
+-->
 
 #### Past Researchers:
-[Nikhil Ravi](https://nikhil-ravi.github.io) (Cornell Tech)
+[Eli Kerr](https://www.linkedin.com/in/eli-kerr-067234102/) (Kevala) \
+[Vivek Kumar Singh](https://research-hub.nrel.gov/en/persons/vivek-kumar-singh) (NREL) \
+[Abhijeet Sahu](https://research-hub.nrel.gov/en/persons/abhijeet-sahu/) \
+[Pete Baker](https://www.linkedin.com/in/peteb4ker/) (Kevala) \
+[Ryan Cryar](https://www.nrel.gov/research/staff/ryan-cryar.html) (NREL) \
+[Valerie Hendrix](https://profiles.lbl.gov/21406-valerie-hendrix/publications) (LBNL) \
+[Hang Liu](https://scholar.google.com/citations?user=n1tKLQcAAAAJ&hl=en) ([Cornell Tech](https://www.tech.cornell.edu) Postdoc 2023-2025 → Assistant Professor, University of Macao) \
+[Parth Pradhan](https://www.linkedin.com/in/parth-pradhan-abb9966/) (Kevala) \
+[Nikhil Ravi](https://nikhil-ravi.github.io) (Ph.D., Cornell Tech, 2024 → finance sector) \
+[Dr. Tong Wu](https://tong-andrew-wu.github.io) ([Cornell Tech](https://www.tech.cornell.edu) Postdoc, 2022-2024 → Assistant Professor, University of Central Florida)
 
 #### Partners:
 [Cornell Tech](https://www.tech.cornell.edu) \
 [Kevala, Inc.](https://kevala.com) \
+[Lawrence Livermore National Laboratory (LLNL)](https://llnl.gov) 
+
+#### Past Partners:
+
 [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov)
 
 ### Press regarding this project:
@@ -78,14 +98,41 @@ DOE Press Release: "[DOE Announces $39 Million in Research Funding to Enhance Cy
 
 ### Presentations relating to this project:
 
-Sean Peisert, “LBNL Electric Grid Cybersecurity research and Trustworthy Scientific Cyberinfrastructure,” [Networking and Information Technology Research and Development (NITRD) Cyber Security and Information Assurance (CSIA) Interagency Working Group (IWG)](https://www.nitrd.gov/coordination-areas/csia/) Meeting, May 23, 2024.
+Andrew Campbell, Anna Scaglione, and Sean Peisert, "Decentralized Differentially Private Power Method" (poster), [Theory and Practice of Differential Privacy](https://tpdp.journalprivacyconfidentiality.org/2025/), Mountain View, CA, June 2-3, 2025.
+
+Sean Peisert, “LBNL Electric Grid Cybersecurity Research and Trustworthy Scientific Cyberinfrastructure,” [Networking and Information Technology Research and Development (NITRD) Cyber Security and Information Assurance (CSIA) Interagency Working Group (IWG)](https://www.nitrd.gov/coordination-areas/csia/) Meeting, May 23, 2024.
 
 
 ### Publications resulting from this project:
+
+Hang Liu, Anna Scaglione, and Sean Peisert, "[Differentially Private Distribution Release of Gaussian Mixture Models via KL-Divergence Minimization](https://doi.org/10.1109/TIFS.2026.3750688)," _[IEEE Transactions on Information Forensics and Security](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)_, 21:9904–9919, 05 November, 2026. 
+
+Andrew Campbell, Chenyue Zhang, Hang Liu, Victor Elvira, Anna Scaglione, Sean Peisert, "[When Do Differentially Private Inputs Protect Graph Shift Operators?](https://arxiv.org/abs/2609.28899)," arXiv preprint	arXiv:2609.28899, 24 Sep 2026.
+
+Andrew Campbell, Chenyue Zhang, Anna Scaglione, and Sean Peisert, 
+"Differentially Private Synthetic Voltage Phasor Release via Power-Flow Propagation of Loads," _Proceedings of the 60th [Asilomar Conference on Signals, Systems, and Computers](https://www.asilomarsscconf.org), Monterey, CA, October 25–28, 2026.
+
+Chenyue Zhang, Andrew Campbell, Anna Scaglione, and Sean Peisert, “Reconstruction Limits for Repeated Differentially Private Aggregates: A Cramer-Rao Perspective on Query Geometry," _[Theory and Practice of Differential Privacy (TPDP)](https://tpdp.journalprivacyconfidentiality.org/2026/)_, Boston, MA, June 1–2, 2026.
+
+Chenyue Zhang, Andrew Campbell, Anna Scaglione, and Sean Peisert, "[Reconstruction Limits for Repeated Differentially Private Aggregates: A Cramer-Rao Perspective on Query Geometry](https://doi.org/10.48550/arXiv.2606.19275)," arXiv preprint arXiv:2606.19275, 17 Jun 2026.
+
+Andrew Campbell, Chenyue Zhang, Anna Scaglione, Eli Kerr, Merilyn Chesler, and Sean Peisert, "[Differentially Private Synthetic Voltage Phasor Release for Distribution Grids](https://doi.org/10.48550/arXiv.2605.02390)," arXiv preprint arXiv:2605.02390, 4 May 2026.
+
+Tong Wu, Anna Scaglione, Nikhil Ravi, Sean Peisert, and Daniel Arnold, "[Optimal Control of Differentially Private EV Charging: A Scalable Learning Approach under Uncertainty](https://doi.org/10.1109/JIOT.2025.3622650)," _[IEEE Internet of Things Journal](https://ieee-iotj.org)_, 17 Oct 2025.
+
+Andrew Campbell, Anna Scaglione, Hang Liu, Victor Elvira, Sean Peisert, Daniel Arnold, "[Differential Privacy of Network Parameters from a System Identification Perspective](https://arxiv.org/abs/2509.20460)," arXiv preprint arXiv:2509.20460, September 24, 2025.
+
+Andrew Campbell, Anna Scaglione, Sean Peisert, “[Decentralized Differentially Private Power Method](https://arxiv.org/abs/2507.22849),” arXiv preprint arXiv:2507.22849, July 30, 2025.
+
+Hang Liu, Anna Scaglione, Sean Peisert, “[Differentially Private Distribution Release of Gaussian Mixture Models via KL-Divergence Minimization](https://arxiv.org/abs/2507.22849),” arXiv preprint arXiv:2506.0346, 4 Jun 2025.
+
+Hang Liu, Anna Scaglione, and Sean Peisert, ”[Graph-Signal-to-Graph Matching for Network De-anonymization Attacks](https://doi.org/10.1109/TIFS.2024.3483669),”_[IEEE Transactions on Information Forensics and Security](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206")_, 19:10043-10057, Oct 18, 2024.
+
+Sachin Kadam, Anna Scaglione, Nikhil Ravi, Sean Peisert, Brent Lunghino, and Aram Shumavon, "[Optimum Noise Mechanism for Differentially Private Queries in Discrete Finite Sets](https://doi.org/10.1186/s42400-024-00239-3)</A>,"
+_[Cybersecurity](https://cybersecurity.springeropen.com)_, 7(1):54, 25 September 2024.
 
 Hang Liu, Anna Scaglione, and Sean Peisert, “[Privacy Leakage in Graph Signal to Graph Matching Problems](https://doi.org/10.1109/ICASSP48485.2024.10447364),” _Proceedings of the [IEEE International Conference on Acoustics, Speech, and Signal Processing](https://2024.ieeeicassp.org/)_, Seoul, South Korea, April 14–19, 2024.
 
 Nikhil Ravi, Anna Scaglione, Sean Peisert, and Parth Pradhan, "[Differentially Private Communication of Measurement Anomalies in the Smart Grid](https://arxiv.org/abs/2403.02324)," _arXiv preprint_ arXiv:2403.02324, 4 Mar 2024.
 
-
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

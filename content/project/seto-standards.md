@@ -58,6 +58,6 @@ This project was supported by the U.S. Department of Energy's [Solar Energy Tech
 
 ### Publications resulting from this project:
 
-Robert Currie, Sean Peisert, Anna Scaglione, Aram Shumavon, and Nikhil Ravi, "Data Privacy for the Grid: Toward a Data Privacy Standard for Inverter-Based and Distributed Energy Resources," _[IEEE Power & Energy Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8014)_, 21(5), pp. 58-57, Sept.-Oct 2023.
+Robert Currie, Sean Peisert, Anna Scaglione, Aram Shumavon, and Nikhil Ravi, "[Data Privacy for the Grid: Toward a Data Privacy Standard for Inverter-Based and Distributed Energy Resources](https://doi.org/10.1109/MPE.2023.3288595)," _[IEEE Power & Energy Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8014)_, 21(5), pp. 58-57, Sept.-Oct 2023.
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

@@ -38,8 +38,8 @@ caption = ""
 
 #### Faculty Scientists
 
-[Chen-Nee Chuah](https://crd.lbl.gov/divisions/scidata/idf/affiliates/chen-nee-chuah/) (LBNL Faculty Scientist / UC Davis)  
-[Dipak Ghosal](https://crd.lbl.gov/divisions/scidata/idf/affiliates/dipak-ghosal/) (LBNL Faculty Scientist / UC Davis)
+[Chen-Nee Chuah](https://crd.lbl.gov/chen-nee-chuah/) (LBNL Faculty Scientist / UC Davis)  
+[Dipak Ghosal](https://crd.lbl.gov/dipak-ghosal/) (LBNL Faculty Scientist / UC Davis)
 
 
 #### Graduate Students
@@ -69,4 +69,4 @@ Chang Liu, "Network Monitoring and Security Enhancement in Software-Defined Netw
 [LBNL DDoS Detection on Science Networks](https://github.com/lbnl-cybersecurity/ddos-detection)
 
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

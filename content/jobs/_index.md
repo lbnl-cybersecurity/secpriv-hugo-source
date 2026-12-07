@@ -7,7 +7,7 @@ active = true
 date = 2018-08-24T00:00:00
 
 # Note: a full width section format can be enabled by commenting out the `title` and `subtitle` with a `#`.
-title = "Open Jobs in LBNL Cybersecurity research"
+title = "Open Jobs in LBNL Cybersecurity R&D"
 subtitle = ""
 
 # Order that this section will appear in.
@@ -52,7 +52,9 @@ Berkeley Lab [Computing Sciences Research](http://crd.lbl.gov/) has an immediate
 
 #### Graduate Students
 
-Applications from interested graduate students working in security and privacy areas pertinent to our application areas are always welcome.  Interested students should contact [Dr. Sean Peisert](sppeisert@lbl.gov) directly, including a CV and a detailed letter describing why your interest and expertise is relevant to our group's work.
+<!--Applications from interested graduate students working in security and privacy areas pertinent to our application areas are always welcome.  -->
+
+Our team is seeking graduate students with interest and expertise in computer architecture and low-level operating systems work to support [confidential computing projects](https://secpriv.lbl.gov/project/desc/).  Interested students should contact [Dr. Sean Peisert](sppeisert@lbl.gov) directly, including a CV and a detailed letter describing why your interest and expertise is relevant to our group's work.
 
 <!--
 

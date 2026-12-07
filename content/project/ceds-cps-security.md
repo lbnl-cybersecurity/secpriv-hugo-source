@@ -42,7 +42,7 @@ This project was supported by the U.S. Department of Energy's [Cybersecurity for
 #### Principal Investigators:
 
 [Sean Peisert](https://www.cs.ucdavis.edu/~peisert/) (PI; LBNL)  
-[Chuck McParland](https://crd.lbl.gov/divisions/scidata/idf/affiliates/charles-mcparland/) (PI; LBNL)  
+[Chuck McParland](https://crd.lbl.gov/charles-mcparland/) (PI; LBNL)  
 [Anna Scaglione](http://web.ece.ucdavis.edu/scaglionelab/cv/) (Lead at UC Davis)
 
 #### Postdocs
@@ -90,4 +90,4 @@ Xiao Li, Zhifang Wang, Vishak Muthukumar, Anna Scaglione, Sean Peisert, and Chuc
 
 
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

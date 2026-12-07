@@ -18,9 +18,13 @@ priority = 0.8
 
 +++
 
-LBNL's cybersecurity research team has produced a variety of software tools and libraries that are publicly available for use.  A partial listing of selected software is below:
+LBNL's cybersecurity and privacy R&D team has produced a variety of software tools and libraries that are publicly available for use.  A partial listing of selected software is below:
 
-* [CEDS DP K-Means Clustering](https://github.com/lbnl-cybersecurity/CEDSKMeans).  This repository contains the code for the CEDS Data Product K-Means Clustering. 
+* [Differentially Private Adaptive Noise Injection DP-ANI](https://github.com/lbnl-cybersecurity/DPANI).  This software implements a differential privacy-based privacy model for mobility applications that protects origins and destinations from being inferred from aggregated mobility datasets. This is achieved by injecting Planar Laplace noise to the user origin and destination GPS points. The noisy GPS points are then transformed into a link representation using a link-matching algorithm. Finally, the link trajectories form an aggregated mobility network.
+
+* [Differentially Private Map Matching (DPMM)](https://github.com/lbnl-cybersecurity/DPMM).  This software implements a differential privacy (DP)-based map-matching algorithm, that generates link-level location trajectories in a privacy-preserving manner to protect users’ origin destinations (OD) and travel paths. OD privacy is achieved by injecting Planar Laplace noise to the user OD GPS points. Travel-path privacy is provided with randomized travel path construction using exponential DP mechanism. The injected noise level is selected adaptively, by considering the link density of the location and the functional category of the localized links. For path privacy, our mechanism samples waypoints and selects candidate paths between waypoints. 
+
+* [CEDS DP K-Means Clustering](https://github.com/lbnl-cybersecurity/CEDSKMeans).  This software implements K-means clustering to power grid advanced metering infrastructure (AMI) data to obtain customer labels and centroids for a set of load time series by applying the framework of differential privacy.  This is useful to generate differentially private synthetic load data consistent with the labeled data. 
 
 * [LBNL Physics-Based Intrusion Detection Zeek/Bro Modules](https://github.com/lbnl-cybersecurity/LBNL_Physics_Based_IDS).   
 This software contains a set of signatures for use with the Zeek (née Bro) Network Security Monitor that analyze communication with a physical system and compare the effects of that communication with a physical simulation of the device.  This software was originally applied to analyzing attacks on network-connected equipment that controls various functions within the power grid.

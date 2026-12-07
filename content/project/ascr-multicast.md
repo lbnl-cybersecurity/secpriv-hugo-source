@@ -7,7 +7,7 @@ show_date = false
 
 # Tags: can be used for filtering projects.
 # Example: `tags = ["machine learning", "deep-learning"]`
-tags = ["nuclear treaty assurance", "network", "secure systems", "cryptography"]
+tags = ["nuclear nonproliferation", "network", "secure systems", "cryptography"]
 
 # Project summary to display on homepage.
 summary = "This project examined the use of reliable multicast communication protocols, including for the Comprehensive test Ban Treaty."
@@ -51,7 +51,7 @@ The work at LBNL was funded primarily by DOE ASCR.
 [Deb Agarwal](https://dst.lbl.gov/~deba/) \
 [Karlo Berket](https://dblp.org/pid/14/2773.html) \
 [Olivier Chevassut](https://dblp.org/pid/86/4171.html) \
-[Abdelilah Essiari](https://crd.lbl.gov/divisions/scidata/sustainable-software-engineering/staff/abdelilah-essiari/) \
+[Abdelilah Essiari](https://crd.lbl.gov/abdelilah-essiari/) \
 [Guillaume Farret](https://www.linkedin.com/in/guillaume-farret/?originalSubdomain=it) \
 [Keith R. Jackson](https://dblp.org/pid/64/6863.html) \
 [William Johnston](https://www.linkedin.com/in/bill-johnston-69a25014/) \
@@ -70,6 +70,10 @@ Samuel Meder \
 David Pointcheval \
 Frank Siebenlist \
 Gene Tsudik
+
+### Press regarding this project:
+
+[Nuclear Test Ban Treaty: Jumping Through International Hoops](https://www2.lbl.gov/Publications/Currents/Archive/Oct-22-1999.html#RTFToC1) — October 22, 1999
 
 ### Selected publications resulting from this project:
 
@@ -114,7 +118,7 @@ Emmanuel Bresson, Olivier Chevassut, and David Pointcheval. "[The group Diffie-H
 
 Emmanuel Bresson, Olivier Chevassut, David Pointcheval, [Security Proofs for an Efficient Password-Based Key Exchange](https://eprint.iacr.org/2002/192.ps). IACR Cryptol. ePrint Arch. 2002.
 
-Deborah A. Agarwal. [Discussion Of Reliable Multicast Deployment Progress For The Continuous Data Protocol](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.106.8499&rep=rep1&type=pdf). In _Proceedings of the 23rd Annual DoD/DOE Seismic Research Review: Worldwide Monitoring of Nuclear Explosions_, Jackson Hole, WY, Oct. 2001.
+Deborah A. Agarwal. [Discussion Of Reliable Multicast Deployment Progress For The Continuous Data Protocol](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=71f770f537a7478512e4f450133f7d749cc25934). In _Proceedings of the 23rd Annual DoD/DOE Seismic Research Review: Worldwide Monitoring of Nuclear Explosions_, Jackson Hole, WY, Oct. 2001.
 
 Deborah A Agarwal, Olivier Chevassut, Mary R Thompson, and Gene Tsudik. [An integrated solution for secure group communication in wide-area networks](https://www.osti.gov/servlets/purl/780589). In _Proceedings of the Sixth IEEE Symposium on Computers and Communications_, pages 22–28, 2001.
 
@@ -130,4 +134,4 @@ Giuseppe Ateniese, Olivier Chevassut, Damian Hasse, Yongdae Kim, and Gene Tsudik
 Deborah A Agarwal. [Using multicast in the global communications infrastructure for group communication](https://www.osti.gov/servlets/purl/767536). Lawrence Berkeley National Laboratory, 1999.
 
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/).

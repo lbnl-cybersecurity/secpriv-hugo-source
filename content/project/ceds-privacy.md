@@ -73,7 +73,7 @@ DOE Press Release: "[Department of Energy Announces Awardees of $30 Million Rese
 [Rojin Zandi](https://sinelab.tech.cornell.edu/research/people/rojin_zandi/) (Cornell Tech) \
 [Sachin Kadam](https://www.public.asu.edu/~skadam6/) (ASU) \
 [Daniel Arnold](https://eta.lbl.gov/people/daniel-arnold) (LBNL) \
-[Reinhard Gentz](https://crd.lbl.gov/divisions/scidata/idf/staff/reinhard-gentz/) (LBNL) \
+[Reinhard Gentz](https://crd.lbl.gov/reinhard-gentz/) (LBNL) \
 [Raksha Ramakrishnan](https://www.linkedin.com/in/raksha-ramakrishna-b4390374/) (KTH) \
 [Ciaran Roberts](http://eetd.lbl.gov/people/ciaran-roberts-0) (LBNL) 
 
@@ -94,10 +94,13 @@ DOE Press Release: "[Department of Energy Announces Awardees of $30 Million Rese
 
 Sean Peisert, “Cybersecurity and Privacy research for Science and Energy,” [Networking and Information Technology Research and Development (NITRD) Cyber Security and Information Assurance (CSIA) Interagency Working Group (IWG)](https://www.nitrd.gov/coordination-areas/csia/) Meeting, March 24, 2022.
 
+### Software resulting from this project:
+
+* [CEDS DP K-Means Clustering](https://github.com/lbnl-cybersecurity/CEDSKMeans)
 
 ### Publications resulting from this project:
 
-Tong Wu, Anna Scaglione, Adrian Petru Surani, Daniel Arnold, and Sean Peisert, "Network-Constrained Reinforcement Learning for Optimal EV Charging Control,” Proceedings of the _[IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)](https://sgc2023.ieee-smartgridcomm.org)_, October 31–November 3, 2023.
+Tong Wu, Anna Scaglione, Adrian Petru Surani, Daniel Arnold, and Sean Peisert, "Network-Constrained Reinforcement Learning for Optimal EV Charging Control,” _Proceedings of the [IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)](https://sgc2023.ieee-smartgridcomm.org)_, October 31–November 3, 2023.
 
 Robert Currie, Sean Peisert, Anna Scaglione, Aram Shumavon, and Nikhil Ravi, "Data Privacy for the Grid: Toward a Data Privacy Standard for Inverter-Based and Distributed Energy Resources," _[IEEE Power & Energy Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8014)_, 21(5), pp. 58-57, Sept.-Oct 2023.
 
@@ -118,4 +121,4 @@ Sachin Kadam, Anna Scaglione, Nikhil Ravi, Sean Peisert, Brent Lunghino, and Ara
 Nikhil Ravi, Anna Scaglione, and Sean Peisert, "Colored Noise Mechanism for Differentially Private Clustering," *arXiv preprint* [arXiv:2111.07850](https://arxiv.org/abs/2111.11661), 15 Nov 2021. 
 
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

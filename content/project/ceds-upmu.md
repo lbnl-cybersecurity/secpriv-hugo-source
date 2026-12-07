@@ -75,7 +75,7 @@ This project is supported by the U.S. Department of Energy's [Cybersecurity for 
 
 #### Project Alumni:
 
-[Chuck McParland](https://crd.lbl.gov/divisions/scidata/idf/affiliates/charles-mcparland/) (Former Co-PI; LBNL → RTISYS / LBNL Affiliate)[  
+[Chuck McParland](https://crd.lbl.gov/charles-mcparland/) (Former Co-PI; LBNL → RTISYS / LBNL Affiliate)[  
 ](http://www.enernex.com/)[Emma Stewart](http://eetd.lbl.gov/people/emma-stewart) (Former Co-PI; LBNL → LLNL)
 
 ### Press regarding this project:
@@ -119,4 +119,4 @@ Mahdi Jamei, Emma Stewart, Sean Peisert, Anna Scaglione, Chuck McParland, Ciaran
 
 **Analytics for Stream-Processing Architecture for Real-time Cyber-physical Security (Analytic-SPARCS).**  
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for energy delivery systems](/research/ceds/).

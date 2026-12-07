@@ -36,4 +36,4 @@ This seed project looked at defining means for understanding what data can be sa
 
 More information is available at the [UC Davis data sanitization project web site](http://www.cs.ucdavis.edu/%7Epeisert/projects/sanitization.html).
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

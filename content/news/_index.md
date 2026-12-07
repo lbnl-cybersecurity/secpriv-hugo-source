@@ -1,10 +1,19 @@
 ---
-title: "LBNL Cybersecurity Research News"  # Add a page title.
+title: "LBNL Cybersecurity R&D News"  # Add a page title.
 date: "2019-01-01T00:00:00Z"  # Add today's date.
 #type: "widget_page"
 sitemap:
   priority = 0.7
 ---
+
+
+[Inside the Year in Research Cybersecurity: The Trusted CI Annual Report](https://blog.trustedci.org/2026/10/2026report%20.html) — Oct. 7, 2026
+
+[Safely Steering Scientific Progress on the High Seas](https://blog.trustedci.org/2025/10/researchvessels.html) — Oct. 1, 2025
+
+[Expert Interview: Sean Peisert on Cybersecurity Research](https://newscenter.lbl.gov/2025/07/30/expert-interview-sean-peisert-on-cybersecurity-research/) — Jul. 30, 2025
+
+[Announcing the Publication of v2 of the Trusted CI OT Procurement Matrix & Companion Guide](https://blog.trustedci.org/2024/10/v2-OT-Matrix-and-Guide.html) — Oct. 7, 2024
 
 [Cybersecurity Center of Excellence Receives Five-Year, $6M/Year Award From NSF](https://cs.lbl.gov/news-media/news/2024/trusted-ci-nsf-release) [[expanded announcement](https://crd.lbl.gov/news-and-publications/news/2024/trusted-ci-nsf-award)] — Oct. 3, 2024
 

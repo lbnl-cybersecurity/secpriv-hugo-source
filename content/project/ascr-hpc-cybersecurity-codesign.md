@@ -48,10 +48,10 @@ caption = ""
 
 #### Project Alumni:
 [Bogdan Copos](https://sites.google.com/a/ucdavis.edu/bogdancopos/) (LBNL/[UC Davis](http://www.cs.ucdavis.edu); Ph.D. 2017) → SRI International  →  Google   
-[Prof. Hein Meling](https://crd.lbl.gov/divisions/scidata/idf/affiliates/hein-meling/) (LBNL/[University of Stavanger](http://www.ux.uis.no/~meling/))   
-[Amir Teshome Wonjiga](https://crd.lbl.gov/divisions/scidata/idf/affiliates/amir-teshome-wonjiga/) (LBNL/[INRIA Rennes](https://www.inria.fr/en/centre/rennes); Ph.D. 2019)   
-[Reinhard Gentz](https://crd.lbl.gov/divisions/scidata/idf/staff/reinhard-gentz/) (LBNL)   
-[Anna Giannakou](https://crd.lbl.gov/divisions/scidata/idf/staff/anna-giannakou/) (LBNL)   
+[Prof. Hein Meling](https://crd.lbl.gov/hein-meling/) (LBNL/[University of Stavanger](http://www.ux.uis.no/~meling/))   
+[Amir Teshome Wonjiga](https://crd.lbl.gov/amir-teshome-wonjiga/) (LBNL/[INRIA Rennes](https://www.inria.fr/en/centre/rennes); Ph.D. 2019)   
+[Reinhard Gentz](https://crd.lbl.gov/reinhard-gentz/) (LBNL)   
+[Anna Giannakou](https://crd.lbl.gov/anna-giannakou/) (LBNL)   
 
 
 [Lowe-Power]: https://faculty.engineering.ucdavis.edu/lowepower/
@@ -182,4 +182,4 @@ Sean Peisert, [Security Expert on Why HPC Matters - Cybersecurity for HPC System
 Ayaz Akram, [Setting up Trusted HPC System in the Cloud](https://arch.cs.ucdavis.edu/blog/2020-11-19-cloud-hpc), November 19, 2020.
 
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).

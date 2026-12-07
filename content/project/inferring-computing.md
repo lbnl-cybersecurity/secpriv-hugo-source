@@ -66,4 +66,4 @@ More information is available on other LBNL research projects focusing on [cyber
 
 [Identifying Computational Operations Based on Power Measurements](https://ipo.lbl.gov/lbnl2016-053/)
 
-More information is available on other Berkeley Lab research projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
+More information is available on other Berkeley Lab R&D projects focusing on [cybersecurity](/projects/) in general, as well as specifically on [cybersecurity for research cyberinfrastructure and high-performance computing](/research/research-cyberinfrastructure/).
