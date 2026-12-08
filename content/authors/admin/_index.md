@@ -1,5 +1,6 @@
 ---
 title: 'Cybersecurity R&D for Research Cyberinfrastructure, Energy Systems, and Nuclear Nonproliferation at LBNL'
+superuser: true
 #role: 'Professor'
 #degree: 'PhD'
 #institutions:

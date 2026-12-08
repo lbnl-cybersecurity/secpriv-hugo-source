@@ -2,7 +2,7 @@
 title = "Collaborative Learning with Obfuscation Assurances for grid Knowledge (CLOAK)"
 date = 2026-10-01
 draft = false
-profile = true
+profile = false
 show_date = false
 
 # Tags: can be used for filtering projects.

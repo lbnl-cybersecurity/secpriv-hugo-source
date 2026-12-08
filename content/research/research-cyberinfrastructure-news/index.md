@@ -4,7 +4,10 @@ date: "2019-01-01T00:00:00Z"  # Add today's date.
 active: true
 #type: "widget_page"
 sitemap:
-  priority = 0.7
+  priority: 0.7
+url: /research/research-cyberinfrastructure/news/
+build:
+  list: never
 ---
 
 [Announcing the Publication of v2 of the Trusted CI OT Procurement Matrix & Companion Guide](https://blog.trustedci.org/2024/10/v2-OT-Matrix-and-Guide.html) – Oct. 7, 2024
