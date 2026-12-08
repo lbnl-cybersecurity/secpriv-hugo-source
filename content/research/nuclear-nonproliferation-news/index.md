@@ -8,6 +8,8 @@ sitemap:
 build:
   list: never
 url: /research/nuclear-nonproliferation/news/
+share: false
+profile: false
 ---
 
 [Nuclear Test Ban Treaty: Jumping Through International Hoops](https://www2.lbl.gov/Publications/Currents/Archive/Oct-22-1999.html#RTFToC1) — October 22, 1999

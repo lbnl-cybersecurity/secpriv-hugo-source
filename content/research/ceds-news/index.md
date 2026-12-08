@@ -8,6 +8,8 @@ sitemap:
 build:
   list: never
 url: /research/ceds/news/
+share: false
+profile: false
 ---
 
 [Berkeley Lab Leading the Way with New Cybersecurity Projects](https://crd.lbl.gov/news-and-publications/news/2023/berkeley-lab-leading-the-way-with-new-cybersecurity-projects/) — Nov. 6, 2023

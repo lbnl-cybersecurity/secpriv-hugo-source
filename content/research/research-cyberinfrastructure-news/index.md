@@ -8,6 +8,8 @@ sitemap:
 build:
   list: never
 url: /research/research-cyberinfrastructure/news/
+share: false
+profile: false
 ---
 
 [Announcing the Publication of v2 of the Trusted CI OT Procurement Matrix & Companion Guide](https://blog.trustedci.org/2024/10/v2-OT-Matrix-and-Guide.html) – Oct. 7, 2024
