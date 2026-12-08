@@ -84,7 +84,7 @@ This project is supported by the US Department of Energy's Office of Science's [
 
 [Berkeley Lab Researchers Contribute to Making Blockchains Even More Robust](https://cs.lbl.gov/news-media/news/2018/berkeley-lab-researchers-contribute-to-making-blockchains-even-more-robust/) — January 30, 2018
 
-[ESnet's Science DMZ Design Could Help Transfer, Protect Medical Research Data](/news-and-publications/news/2017/esnets-science-dmz-design-could-help-transfer-protect-medical-research-data/) (Science Node) — October 16, 2017
+[ESnet's Science DMZ Design Could Help Transfer, Protect Medical Research Data](https://crd.lbl.gov/news-and-publications/news/2017/esnets-science-dmz-design-could-help-transfer-protect-medical-research-data/) (Science Node) — October 16, 2017
 
 [Berkeley Lab's cybersecurity expert Sean Peisert discusses challenges & opportunities of securing HPC](https://twitter.com/LBNLcs/status/900819240734920704) — Aug. 24, 2017
 

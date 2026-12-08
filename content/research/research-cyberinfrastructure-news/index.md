@@ -88,4 +88,4 @@ url: /research/research-cyberinfrastructure/news/
 
 [NSF Cybersecurity Center of Excellence, ESnet Organize Working Group on Open Science Threats](https://www.es.net/news-and-publications/esnet-news/2016/nsf-cybersecurity-center-of-excellence-esnet-organize-working-group-on-open-science-threats/) — Jun. 22, 2016
 
-[ESnet, CENIC Announce Joint Cybersecurity Initiative - CRD’s Sean Peisert to serve as director of initiative](/news-and-publications/news/2016/esnet-cenic-announce-joint-cybersecurity-initiative/) \[[TABL](http://today.lbl.gov/2016/06/28/esnet-helps-tackle-cybersecurity-threats-to-open-science/)\] — Jan. 19, 2016
+[ESnet, CENIC Announce Joint Cybersecurity Initiative - CRD’s Sean Peisert to serve as director of initiative](https://crd.lbl.gov/news-and-publications/news/2016/esnet-cenic-announce-joint-cybersecurity-initiative/) \[[TABL](http://today.lbl.gov/2016/06/28/esnet-helps-tackle-cybersecurity-threats-to-open-science/)\] — Jan. 19, 2016

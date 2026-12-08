@@ -59,7 +59,7 @@ Melissa Stockman, Dipankar Dwivedi, Reinhard Gentz, Sean Peisert, "[Detecting Pr
 Bogdan Copos, Sean Peisert (advisor), [_Modeling Systems Using Side Channel Information_](https://www.escholarship.org/uc/item/1xb249zt). PhD dissertation, University of California, Davis, 2017.
 
 
-More information is available on other LBNL research projects focusing on [cybersecurity](/) in general, as well as specifically on [HPC Security projects](/research/hpc-security/).
+More information is available on other LBNL research projects focusing on [cybersecurity](/) in general, as well as specifically on [HPC Security projects](/research/research-cyberinfrastructure/).
 
 
 ### Software resulting from this project:

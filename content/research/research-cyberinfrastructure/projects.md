@@ -104,7 +104,7 @@ Recent highlights of Berkeley Lab Computing Sciences' cybersecurity R&D activiti
 
 [ASCR Cybersecurity for Scientific Computing Workshop](https://www.orau.gov/integrity2015/), June 2–3, 2015 \[[report](http://science.osti.gov/~/media/ascr/pdf/programdocuments/docs/ASCR_Cybersecurity_20_Research_Pathways_and_Ideas_Workshop.pdf)\]
 
-[ASCR Cybersecurity Workshop](http://www.orau.gov/cybersecurity2015/), January 7–9, 2015 \[[report](http://science.osti.gov/~/media/ascr/pdf/programdocuments/docs/ASCR_Cybersecurity_For_Scientific_Computing_Integrity_Report_2015.pdf), [news](/news-and-publications/news/2015/peisert-compiles-workshop-report-on-securing-scientific-computing-integrity/)\]
+[ASCR Cybersecurity Workshop](http://www.orau.gov/cybersecurity2015/), January 7–9, 2015 \[[report](http://science.osti.gov/~/media/ascr/pdf/programdocuments/docs/ASCR_Cybersecurity_For_Scientific_Computing_Integrity_Report_2015.pdf), [news](https://crd.lbl.gov/news-and-publications/news/2015/peisert-compiles-workshop-report-on-securing-scientific-computing-integrity/)\]
 
 [DOE Grassroots Cybersecurity Initiative](https://wiki.cac.washington.edu/display/doe/Home), 2008–2010 \[[Frincke presentation](https://science.osti.gov/~/media/ascr/ascac/pdf/meetings/feb08/Frincke_presentation.pdf), [Catlett ASCAC presentation,](https://science.osti.gov/~/media/ascr/ascac/pdf/meetings/mar09/Catlett.pdf) [report 1](https://science.osti.gov/~/media/ascr/pdf/program-documents/docs/Cyber_security_science_dec_2008.pdf), [report 2](https://science.osti.gov/~/media/ascr/pdf/program-documents/docs/Complex_networked_systems_program_final.pdf), [report 3](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.470.776&rep=rep1&type=pdf)\]
 

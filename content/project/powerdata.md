@@ -50,7 +50,7 @@ The data available is a set of power measurements and annotations, and an interf
 The manufacturer <a href="http://www.powerstandards.com/">Power Standards Laboratory (PSL)</a>  supplied and tested the measurement technology, which is based on PSL's already commercialized <a href="http://www.powersensorsltd.com/PQube3.php">PQube power quality recorder</a>.
 
 
-For the data collected by the [CEDS µPMU project](/projects/ceds-upmu), please reference this publication for citations, which also contains more information on the dataset:
+For the data collected by the [CEDS µPMU project](/project/ceds-upmu/), please reference this publication for citations, which also contains more information on the dataset:
 
 Sean Peisert, Reinhard Gentz, Joshua Boverhof, Chuck McParland, Sophie Engle, Abdelrahman Elbashandy, and Dan Gunter, "<A HREF="https://doi.org/10.21990/C21599">LBNL Open Power Data</A>," LBNL Technical Report, May 2017. DOI:<A HREF="https://doi.org/10.21990/C21599">10.21990/C21599</A>
 
