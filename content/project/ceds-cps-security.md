@@ -79,7 +79,7 @@ Chuck McParland, Sean Peisert, and Anna Scaglione, "[Monitoring Security of Netw
 
 Georgia Koutsandria, Vishak Muthukumar, Masood Parvania, Sean Peisert, Chuck McParland, and Anna Scaglione, "[A Hybrid Network IDS for Protective Digital Relays in the Power Transmission Grid](http://www.escholarship.org/uc/item/4m08h4xn.pdf)," _Proceedings of the [5th IEEE International Conference on Smart Grid Communications (SmartGridComm)](http://sgc2014.ieee-smartgridcomm.org)_, Venice, Italy, November 3–6, 2014. \[[BibTeX](http://www.cs.ucdavis.edu/%7Epeisert/bibtex/Peisert2014-SmartGridComm.bib)\] \[[DOI](http://dx.doi.org/10.1109/SmartGridComm.2014.7007764)\]
 
-Georgia Koutsandria, _[Cyber Physical Security for Power Grid Protection](/research/2014-Thesis_Koutsandria.pdf),_ M.S. Thesis, Dept. of Electrical and Computer Engineering, University of California, Davis, Sept. 2014. \[[BibTeX](http://www.cs.ucdavis.edu/%7Epeisert/bibtex/Koutsandria2014-Thesis.bib)\]
+Georgia Koutsandria, _Cyber Physical Security for Power Grid Protection,_ M.S. Thesis, Dept. of Electrical and Computer Engineering, University of California, Davis, Sept. 2014. \[[BibTeX](http://www.cs.ucdavis.edu/%7Epeisert/bibtex/Koutsandria2014-Thesis.bib)\]
 
 Masood Parvania, Georgia Koutsandria, Vishak Muthukumar, Sean Peisert, Chuck McParland, and Anna Scaglione, "[Hybrid Control Network Intrusion Detection Systems for Automated Power Distribution Systems](http://www.escholarship.org/uc/item/1q63z548.pdf)," _Proceedings of the [1st International Workshop on Trustworthiness of Smart Grids (ToSG)](http://www.tosg-workshop.org)_, Atlanta, GA, June 23, 2014. \[[BibTeX](http://www.cs.ucdavis.edu/%7Epeisert/bibtex/Peisert2014-ToSG)\] \[[DOI](http://dx.doi.org/10.1109/DSN.2014.81)\]
 
