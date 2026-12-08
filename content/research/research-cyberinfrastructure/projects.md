@@ -140,7 +140,7 @@ Sean Peisert, [Open Science Cyber Risk Profile (OSCRP) Updated with Science DMZ,
 [Announcing the 2022 Trusted CI Annual Challenge on Scientific OT/CPS Security](https://blog.trustedci.org/2022/01/announcing-2022-trusted-ci-annual.html) - Jan. 5, 2022
 
 
-#### [Older News](/news)
+#### [Older News](/research/research-cyberinfrastructure/news/)
 
 ### Key Representative Publications:
 

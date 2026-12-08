@@ -78,7 +78,7 @@ Recent highlights of Berkeley Lab Computing Sciences' cybersecurity R&D activiti
 [Berkeley Lab Leading the Way with New Cybersecurity Projects](https://crd.lbl.gov/news-and-publications/news/2023/berkeley-lab-leading-the-way-with-new-cybersecurity-projects/) — Nov. 6, 2023
 
 
-#### [Older News](/news)
+#### [Older News](/research/ceds/news/)
 
 
 ### Key Representative Publications:

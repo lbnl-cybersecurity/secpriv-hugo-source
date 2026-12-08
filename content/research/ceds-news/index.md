@@ -4,7 +4,10 @@ date: "2019-01-01T00:00:00Z"  # Add today's date.
 active: true
 #type: "widget_page"
 sitemap:
-  priority = 0.7
+  priority: 0.7
+build:
+  list: never
+url: /research/ceds/news/
 ---
 
 [Berkeley Lab Leading the Way with New Cybersecurity Projects](https://crd.lbl.gov/news-and-publications/news/2023/berkeley-lab-leading-the-way-with-new-cybersecurity-projects/) — Nov. 6, 2023

@@ -52,7 +52,7 @@ permalinks:
   tags: '/tag/:slug/'
   categories: '/category/:slug/'
   publication_types: '/publication-type/:slug/'
-disableAliases: true
+disableAliases: false
 outputs:
   #home: []
   home: [HTML, RSS, JSON, WebAppManifest, headers, redirects]
