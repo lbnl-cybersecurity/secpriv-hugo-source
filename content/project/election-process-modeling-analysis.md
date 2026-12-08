@@ -52,7 +52,7 @@ More information is available at the [UC Davis elections and electronic voting p
 
 ### Selected publications resulting from this project
 
-Matt Bishop, Philip Stark, Josh Benaloh, Joseph Kiniry, Ron Rivest, Sean Peisert, Joseph Hall, and Vanessa Teague, "<A HREF="https://lawfareblog.com/open-source-software-wont-ensure-election-security">Open-Source Software Won't Ensure Election Security</A>," <A HREF="https://www.lawfareblog.com">Lawfare</A>, August 24, 2017.  [<A HREF="bibtex/Bishop2017-OSS-Elections.bib">bib</A>]
+Matt Bishop, Philip Stark, Josh Benaloh, Joseph Kiniry, Ron Rivest, Sean Peisert, Joseph Hall, and Vanessa Teague, "<A HREF="https://lawfareblog.com/open-source-software-wont-ensure-election-security">Open-Source Software Won't Ensure Election Security</A>," <A HREF="https://www.lawfareblog.com">Lawfare</A>, August 24, 2017.  [<A HREF="https://www.cs.ucdavis.edu/~peisert/bibtex/Bishop2017-OSS-Elections.bib">bib</A>]
 
 Leon J. Osterweil, Matt Bishop, Heather M. Conboy, Huong Phan, Borislava I. Simidchieva, George S. Avrunin, Lori A. Clarke, and Sean Peisert, "<A HREF="research/2017-TOPS-ElectionProcesses.pdf">A Comprehensive Framework for Using Iterative Analysis to Improve Human-Intensive Process Security: An Election Example</A>," <em><A HREF="http://tops.acm.org">ACM Transactions on Privacy and Security (TOPS)</A></em>, 20(2), March 2017. [<A HREF="http://dx.doi.org/10.1145/3041041">DOI</A>] [<A HREF="http://dl.acm.org/authorize?N23264">OA</A>] [<A HREF="http://www.escholarship.org/uc/item/6r53h7zt">CDL</A>]
 
