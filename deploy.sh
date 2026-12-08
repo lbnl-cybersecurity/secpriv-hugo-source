@@ -30,4 +30,5 @@ else
 fi
 
 git push
-gitgitgiubgitgitgiubgitgitgiued. GitHub Pages usually updates within a few minutes."
+git -C public push
+echo "Pushed. GitHub Pages usually updates within a few minutes."
