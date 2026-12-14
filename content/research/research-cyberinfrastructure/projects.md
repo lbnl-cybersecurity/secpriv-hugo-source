@@ -63,7 +63,7 @@ weight = 50
 
 +++
 
-Lawrence Berkeley National Laboratory (Berkeley Lab) [Computing Sciences Research][CRD] performs extensive research and development in cybersecurity. Its mission-driven emphasis focuses on [security for research cyberinfrastructure, including high-performance computing, high-throughput networking environments, and instrumentation](/research/research-cyberinfrastructure).  Recent R&D sponsors have included the [Department of Energy (DOE)][DOE] [Advanced Scientific Computing Research (ASCR)](https://science.energy.gov/ascr/) program and the [National Science Foundation (NSF)][NSF]  <!--[SaTC](https://www.nsf.gov/funding/pgm_summ.jsp?from=fund&orgAbbr=NSF&pims_id=504709) program and--> [Office of Advanced Cyberinfrastructure (OAC)](https://www.nsf.gov/cise/oac).  
+Lawrence Berkeley National Laboratory (Berkeley Lab) [Computing Sciences Research][CRD] performs extensive research and development in cybersecurity. Its mission-driven emphasis focuses on [security for research cyberinfrastructure, including high-performance computing, high-throughput networking environments, and instrumentation](/research/research-cyberinfrastructure/).  Recent R&D sponsors have included the [Department of Energy (DOE)][DOE] [Advanced Scientific Computing Research (ASCR)](https://science.energy.gov/ascr/) program and the [National Science Foundation (NSF)][NSF]  <!--[SaTC](https://www.nsf.gov/funding/pgm_summ.jsp?from=fund&orgAbbr=NSF&pims_id=504709) program and--> [Office of Advanced Cyberinfrastructure (OAC)](https://www.nsf.gov/cise/oac).  
 
 [CRD]: https://crd.lbl.gov
 [DOE]: https://www.energy.gov

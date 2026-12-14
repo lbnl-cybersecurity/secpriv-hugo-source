@@ -87,8 +87,8 @@ This project is supported by the U.S. Department of Energy's [Cybersecurity for 
 ### Project Workshops and Reports
 
 [Year 1](/talk/ceds_spades_y1_workshop/), held on 12/02/2021  \
-[Year 2](/talk/ceds_spades_y2_workshop), held on 12/08/2022 and 12/15/2022 \
-[Years 3 and 4](/talk/ceds_spades_y3_report)
+[Year 2](/talk/ceds_spades_y2_workshop/), held on 12/08/2022 and 12/15/2022 \
+[Years 3 and 4](/talk/ceds_spades_y3_report/)
 
 
 ### Press regarding this project:
