@@ -19,6 +19,8 @@ priority = 0.9
 +++
 
 
+We do not currently have any job openings.
+
 <!--
 We do not currently have openings for full-time positions.  However, we consider applications from interested graduate students working in security and privacy areas pertinent to our application areas on an ongoing basis, including during the academic year.  Interested students should contact [Dr. Sean Peisert](sppeisert@lbl.gov) directly, including a CV and a detailed letter describing why your interest and expertise is relevant to our group's work.
 -->
@@ -50,11 +52,15 @@ Berkeley Lab [Computing Sciences Research](http://crd.lbl.gov/) has an immediate
 [Read more and Apply](https://lbl.taleo.net/careersection/2/jobdetail.ftl?lang=en&job=95095)
 -->
 
+<!--
 #### Graduate Students
+-->
 
 <!--Applications from interested graduate students working in security and privacy areas pertinent to our application areas are always welcome.  -->
 
+<!--
 Our team is seeking graduate students with interest and expertise in computer architecture and low-level operating systems work to support [confidential computing projects](https://secpriv.lbl.gov/project/desc/).  Interested students should contact [Dr. Sean Peisert](sppeisert@lbl.gov) directly, including a CV and a detailed letter describing why your interest and expertise is relevant to our group's work.
+-->
 
 <!--
 

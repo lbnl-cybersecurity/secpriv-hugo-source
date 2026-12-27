@@ -79,7 +79,7 @@ Highlights of Berkeley Lab Computing Sciences' cybersecurity R&D activities in c
 
 ### Key Representative Publications:
 
-Pei Yao Li, Jayson R. Vavrek, Sean Peisert, "[Inter-Detector Differential Fuzz Testing for Tamper Detection in Gamma Spectrometers]( HREF="https://arxiv.org/abs/2602.00336)
+Pei Yao Li, Jayson R. Vavrek, Sean Peisert, "[Inter-Detector Differential Fuzz Testing for Tamper Detection in Gamma Spectrometers](https://arxiv.org/abs/2602.00336)
 [arXiv preprint arXiv:2602.00336](https://arxiv.org/abs/2602.00336), 30 Jan 2026.
 
 Jayson R. Vavrek, Luozhong Zhou, Joshua Boverhof, Elisa R. Heymann, Barton P. Miller, and Sean Peisert. [Differential Fuzz Testing to Detect Tampering In Sensor Systems and its Application to Arms Control Authentication](https://doi.org/10.1080/08929882.2025.2599015), _[Science \& Global Security](https://scienceandglobalsecurity.org)_, 33(1–3):122–143, 25 Dec 2025. [[arXiv]](https://arxiv.org/abs/2404.05946)
