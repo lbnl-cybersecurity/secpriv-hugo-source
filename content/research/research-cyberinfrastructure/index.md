@@ -6,6 +6,7 @@ sitemap:
   priority: 0.7
     
 aliases:
-- /research/scientific-computing
+  - /research/scientific-computing
+  - /research/hpc-security/
 ---
 
